@@ -1,4 +1,4 @@
-# **eg. Functional Document - How to get started with YouTube**
+# **How to get started with YouTube**
 
 ## Overview
 
