@@ -21,21 +21,21 @@ Before you begin, ensure you have the following:
 2. Click on the preferred video
 
 ## Section 3: Accessing Short-Form Content
-1. Click on the ‘Shorts’ option on the left-hand side of the screen
+1. Click on the _‘Shorts’_ option on the left-hand side of the screen
 2. Browse through the videos by scrolling up or down
 
 ## Section 4: Accessing Platform Activity
-1. Click on the tab marked ‘You’ on the left-hand side of the screen
+1. Click on the tab marked _‘You’_ on the left-hand side of the screen
 2. On the new page, view the account history, created playlists, saved and liked videos
 
 ## Section 5: Creating and Uploading Videos
-1. Click on the + Create button in the top right corner
+1. Click on the _+ Create_ button in the top right corner
 2. From the drop-down list that appears, choose the “upload video” option
 
 ## Section 6: Managing Notifications
 1. Click on the bell icon in the top right corner 
 2. From the drop-down list, click on any notification to go directly to the relevant video or comment.
-3. Click ‘Mark all as read’ to clear your notification count.
+3. Click _‘Mark all as read’_ to clear your notification count.
 
 ## Section 7: Viewing the Profile
 1. Click on the profile picture icon in the top right corner
