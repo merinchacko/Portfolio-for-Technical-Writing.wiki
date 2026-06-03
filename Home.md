@@ -5,7 +5,7 @@ As an aspiring technical writer, I am still learning the ropes of related softwa
 Please find below, the samples of my work, which include infographics and guides geared towards different audiences
 
 # Table of Contents
-1. [Sample Functional Document - YouTube](https://github.com/merinchacko/Portfolio-for-Technical-Writing/wiki/eg.-Functional-Document)
+1. [Sample Functional Document](https://github.com/merinchacko/Portfolio-for-Technical-Writing/wiki/Sample-Functional-Document)
 
 
 
