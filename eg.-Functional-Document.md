@@ -23,6 +23,8 @@ Before you begin, ensure you have the following:
 | Desktop Browser | For detailed browsing |
 | Google account | For personalised content recommendations (optional) |
 
+
+
 ## Section 1: Searching for Videos
 1. Click on the search bar at the top of the screen
 2. Type in the preferred video name or topic
