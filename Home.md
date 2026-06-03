@@ -1,3 +1,9 @@
+Hi, I'm Merin Mary Chacko, and welcome to my portfolio for technical writing!
+
+As an aspiring technical writer, I am still learning the ropes of related software and technology, but I am sure that my dedication and excitement to always learn something new are captured in this portfolio
+
+Please find below, the samples of my work, which include infographics and guides geared towards different audiences
+
 # **How to get started with YouTube**
 
 # Table of Contents
