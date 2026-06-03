@@ -55,8 +55,8 @@ Before you begin, ensure you have the following:
 For more information, visit the [YouTube Help Center](https://support.google.com/youtube/?hl=en)
 
 <div align="left"> 
-	<a href="https://www.youtube.com/watch?v=bVPjcLL9jGM&list=PLgc0GNip2uYX8Wm0c9GAfJsLrEBWxswyA"> 
-		<img src="https://img.youtube.com/vi/bVPjcLL9jGM&list=PLgc0GNip2uYX8Wm0c9GAfJsLrEBWxswyA/0.jpg" style="width:100%;"> 
+	<a href="https://www.youtube.com/watch?v=mTerLFDGjnM"> 
+		<img src="https://img.youtube.com/vi/mTerLFDGjnM/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
