@@ -1,5 +1,16 @@
 # **How to get started with YouTube**
 
+# Table of Contents
+1. [Overview](#overview)
+2. [Prerequisites](#prerequisites)
+3. [Searching for Videos](#section-1-searching-for-videos)
+4. [Browsing by Topic](#section-2-browsing-by-topic)
+5. [Accessing Shortform Content](#section-3-accessing-short-form-content)
+6. [Accessing Platform Activity](#section-4-accessing-platform-activity)
+7. [Creating and Uploading Videos](#section-5-creating-and-uploading-videos)
+8. [Managing Notifications](#section-6-managing-notifications)
+9. [Viewing the Profile](#section-7-viewing-the-profile)
+
 ## Overview
 
 YouTube is a video-sharing platform where users can upload videos ranging from entertainment to informational content in long-form or short video formats. This is a guide for first-time users accessing the platform on a desktop.
@@ -42,6 +53,13 @@ Before you begin, ensure you have the following:
 2. From the drop-down list, choose from the options for account accessibility and data
 
 For more information, visit the [YouTube Help Center](https://support.google.com/youtube/?hl=en)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=bVPjcLL9jGM&list=PLgc0GNip2uYX8Wm0c9GAfJsLrEBWxswyA"> 
+		<img src="https://img.youtube.com/vi/bVPjcLL9jGM&list=PLgc0GNip2uYX8Wm0c9GAfJsLrEBWxswyA/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 
 
 
