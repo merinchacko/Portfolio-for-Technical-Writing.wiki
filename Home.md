@@ -6,6 +6,7 @@ Please find below, the samples of my work, which include infographics and guides
 
 # Table of Contents
 1. [Sample Functional Document](https://github.com/merinchacko/Portfolio-for-Technical-Writing/wiki/Sample-Functional-Document)
+2. [Sample - Navigating AppLaunchpad](https://github.com/merinchacko/Portfolio-for-Technical-Writing/wiki/Sample-‐-Navigating-AppLaunchpad)
 
 
 
